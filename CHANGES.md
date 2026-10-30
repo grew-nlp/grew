@@ -1,3 +1,6 @@
+# 1.22.0 (2026/10/30)
+  - companion release to grewlib 1.22.0
+
 # 1.21.0 (2026/07/30)
   - companion release to grewlib 1.21.0
 

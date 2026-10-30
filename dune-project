@@ -2,7 +2,7 @@
 
 (name grew)
 
-(version 1.21.0)
+(version 1.22.0)
 
 (generate_opam_files true)
 
@@ -28,7 +28,7 @@
   (containers ( >= "3.16" ))
   amr 
   conll
-  (grewlib ( >= "1.20.0" ))
+  (grewlib ( >= "1.22.0" ))
  )
  (tags
   (nlp "graph rewriting")
